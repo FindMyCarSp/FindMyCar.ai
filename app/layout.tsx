@@ -16,9 +16,19 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "FindMyCar",
-  description: "Automotive intelligence for Europe",
+  description: "Automotive Intelligence for Europe",
+  icons: {
+    icon: [
+      { url: "/favicon.ico" },
+      { url: "/favicon-96x96.png", sizes: "96x96", type: "image/png" },
+      { url: "/favicon.svg", type: "image/svg+xml" },
+    ],
+    apple: [
+      { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
+    ],
+  },
+  manifest: "/site.webmanifest",
 };
-
 export default function RootLayout({
   children,
 }: Readonly<{
